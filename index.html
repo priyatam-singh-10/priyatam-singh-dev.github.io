@@ -3,123 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Priyatam Singh, a full stack developer with 4 years of experience. Sixteen live products across education, healthcare, commerce and travel.">
-  <meta name="theme-color" content="#07080c">
-  <meta property="og:title" content="Priyatam Singh | Full Stack Developer">
-  <meta property="og:description" content="Full stack developer. HTML, CSS, JavaScript, jQuery, Bootstrap, PHP and Laravel. Sixteen live products.">
-  <title>Priyatam Singh | Full Stack Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <meta name="description" content="Portfolio of Priyatam Singh — full-stack developer with 4 years of experience and 20+ live products across education, healthcare, commerce and travel.">
+  <meta name="theme-color" content="#0a0c11">
+  <meta property="og:title" content="Priyatam Singh — Full-Stack Developer">
+  <meta property="og:description" content="20+ live products. Education, healthcare, commerce and travel. PHP · Laravel · MySQL · REST APIs.">
+  <title>Priyatam Singh — Full-Stack Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0c11'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23d6ab5e' stroke-opacity='.5'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23d6ab5e' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <!-- ======================= HEADER ======================= -->
   <header class="site-header" id="header">
-    <a class="brand" href="#home" aria-label="Home">
+    <a class="brand" href="#home" aria-label="Priyatam Singh — home">
       <span class="brand-mark">P</span>
-      <span>Priyatam Singh</span>
+      <span class="brand-name">Priyatam Singh</span>
     </a>
+
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
       <span></span><span></span>
     </button>
+
     <nav id="nav" aria-label="Primary">
       <a href="#home">Home</a>
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="button button-gold resume-link" href="resume.pdf" download="Priyatam_Singh_Resume.pdf">Download resume</a>
+ <a class="btn btn-gold header-cta" href="Priyatam_Full_stack.pdf" target="_blank" download="Priyatam_Singh_Resume.pdf">Download resume</a>
+
   </header>
 
   <main>
+    <!-- ======================= HERO ======================= -->
     <section class="hero section" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Full-stack developer</p>
-        <h1>Web products built for <em>production.</em></h1>
-        <p class="lede">Four years delivering education, healthcare, commerce, and travel applications. Interfaces in HTML, CSS, JavaScript, jQuery, and Bootstrap. Application logic in PHP, Laravel, MySQL, and REST APIs.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#projects">View projects</a>
-          <a class="button button-ghost" href="#contact">Get in touch</a>
+        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Available for full-time roles &amp; projects</p>
+        <h1 class="reveal">Full-stack developer building <em>products that ship.</em></h1>
+        <p class="lede reveal">I'm Priyatam Singh. For four years I've designed, built and deployed live web products — education platforms, healthcare systems, e-commerce stores and travel sites — end to end, from pixel to production server.</p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-gold" href="#work">View selected work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
         </div>
-        <ul class="stats">
-          <li><strong>04</strong><span>Years of experience</span></li>
-          <li><strong>20+</strong><span>Live projects</span></li>
-          <li><strong>Live</strong><span>Public websites</span></li>
-        </ul>
+
+        <dl class="stats reveal">
+          <div class="stat"><dt>Years of experience</dt><dd>04</dd></div>
+          <div class="stat"><dt>Live products</dt><dd>20+</dd></div>
+          <div class="stat"><dt>Industries served</dt><dd>07</dd></div>
+        </dl>
       </div>
 
-      <aside class="spotlight" aria-label="Highlighted work">
-        <p class="spotlight-kicker">Featured projects</p>
-        <a class="spot" href="https://rgcsm.org/" target="_blank" rel="noopener noreferrer">
-          <span>01</span>
+      <aside class="hero-card reveal" aria-label="Profile summary">
+        <div class="hero-card-top">
+          <div class="avatar" aria-hidden="true">PS</div>
           <div>
-            <strong>RGCSM</strong>
-            <small>Franchise · Education</small>
+            <p class="hero-card-name">Priyatam Singh</p>
+            <p class="hero-card-role">Full-Stack Developer</p>
           </div>
-          <em aria-hidden="true">↗</em>
-        </a>
-        <a class="spot" href="http://kriscent.com/product/kastrofy" target="_blank" rel="noopener noreferrer">
-          <span>02</span>
-          <div>
-            <strong>KAstrofy</strong>
-            <small>Astrology Paltform</small>
-          </div>
-          <em aria-hidden="true">↗</em>
-        </a>
-        <a class="spot" href="https://ferranzaev.in/" target="_blank" rel="noopener noreferrer">
-          <span>03</span>
-          <div>
-            <strong>Ferranza ev</strong>
-            <small>Ecommerce</small>
-          </div>
-          <em aria-hidden="true">↗</em>
-        </a>
-        <p class="spotlight-note">Each card below links to the live website.</p>
+          <span class="avail"><span class="dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+
+        <div class="hero-card-body">
+          <div class="kv"><span>Core stack</span><strong>PHP · Laravel · MySQL</strong></div>
+          <div class="kv"><span>Frontend</span><strong>HTML · CSS · JS · jQuery · Bootstrap</strong></div>
+          <div class="kv"><span>Integrations</span><strong>Payments · OTP · REST APIs</strong></div>
+          <div class="kv"><span>Infra</span><strong>AWS · Server deployment</strong></div>
+        </div>
+
+        <div class="hero-card-foot">
+          <a class="mini-link" href="mailto:pritamsinghchouhanpsc@gmail.com">pritamsinghchouhanpsc@gmail.com<span aria-hidden="true">↗</span></a>
+          <a class="mini-link" href="https://github.com/priyatam-singh-10" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true">↗</span></a>
+          <a class="mini-link" href="https://www.linkedin.com/in/priyatam-singh-561b50241" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true">↗</span></a>
+        </div>
       </aside>
     </section>
 
+    <!-- ======================= MARQUEE ======================= -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>RGCSM</span><span>RGCSM Publication</span><span>RGCSM Online</span><span>Medisaver</span><span>TSBOS</span><span>Divine Touch</span><span>Kedusity</span><span>K-academics</span><span>MAPL</span><span>Ferrenza EV</span><span>Astrofy</span><span>Paras Travels</span><span>VJoy World</span><span>Shree Shree MSF</span>
-        <span>RGCSM</span><span>RGCSM Publication</span><span>RGCSM Online</span><span>Medisaver</span><span>TSBOS</span><span>Divine Touch</span><span>Kedusity</span><span>K-academics</span><span>MAPL</span><span>Ferrenza EV</span><span>Astrofy</span><span>Paras Travels</span><span>VJoy World</span><span>Shree Shree MSF</span>
+        <span>RGCSM</span><span>RGCSM Publication</span><span>RGCSM Online</span><span>Medisaver</span><span>TSBOS</span><span>Divine Touch</span><span>Kedusity</span><span>K-Academics</span><span>MAPL</span><span>Ferrenza EV</span><span>K-Astrofy</span><span>Paras Travels</span><span>VJoy World</span><span>SNA Mart</span><span>Laiza</span>
+        <span>RGCSM</span><span>RGCSM Publication</span><span>RGCSM Online</span><span>Medisaver</span><span>TSBOS</span><span>Divine Touch</span><span>Kedusity</span><span>K-Academics</span><span>MAPL</span><span>Ferrenza EV</span><span>K-Astrofy</span><span>Paras Travels</span><span>VJoy World</span><span>SNA Mart</span><span>Laiza</span>
       </div>
     </div>
 
+    <!-- ======================= ABOUT ======================= -->
     <section class="section" id="about">
+      <div class="section-head reveal">
+        <p class="kicker">01 — About</p>
+        <h2>Delivery across the <em>whole stack.</em></h2>
+      </div>
+
       <div class="about-grid">
-        <article class="panel about-panel">
-          <p class="kicker">Profile</p>
-          <h2>Full-stack delivery across live products.</h2>
-          <p>I am Priyatam Singh, a full-stack developer with four years of experience. I build responsive interfaces and the application layer behind them, from admin panels and role-based access to course, booking, and commerce workflows. I also integrate payment and OTP gateways. I have working knowledge of AWS, and I deploy applications on servers.</p>
-          <p>The projects on this page are in production. Each one links to a public website.</p>
-          <a class="text-link" href="#contact">Discuss a project <span>↗</span></a>
+        <article class="panel reveal">
+          <h3>Profile</h3>
+          <p>I build responsive interfaces and the application layer behind them — admin panels, role-based access, and course, booking and commerce workflows. I integrate payment and OTP gateways, and I deploy and support what I build on live servers.</p>
+          <p>Everything listed here is in production and open to the public. If you need a product built the same way — from first sketch to a running server — that's exactly what I do.</p>
+          <a class="text-link" href="#contact">Discuss a project <span aria-hidden="true">→</span></a>
         </article>
-        <article class="panel" id="skills">
-          <p class="kicker">Capabilities</p>
-          <h2>Technologies I work with.</h2>
-          <div class="skill-list">
-            <span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST APIs</span>
-            <span>Payment gateways</span><span>OTP gateways</span><span>Third-party integrations</span>
-            <span>AWS</span><span>Server deployment</span>
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>jQuery</span><span>Bootstrap</span>
-            <span>Git &amp; GitHub</span>
-            <span>Cursor</span><span>GPT</span><span>Grok</span><span>Arena</span>
+
+        <article class="panel reveal">
+          <h3>Capabilities</h3>
+          <div class="cap-groups">
+            <div class="cap">
+              <p class="cap-title">Frontend</p>
+              <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>jQuery</span><span>Bootstrap</span></div>
+            </div>
+            <div class="cap">
+              <p class="cap-title">Backend</p>
+              <div class="chips"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST APIs</span></div>
+            </div>
+            <div class="cap">
+              <p class="cap-title">Integrations</p>
+              <div class="chips"><span>Payment gateways</span><span>OTP gateways</span><span>Third-party APIs</span></div>
+            </div>
+            <div class="cap">
+              <p class="cap-title">Infra &amp; tools</p>
+              <div class="chips"><span>AWS</span><span>Server deployment</span><span>Git &amp; GitHub</span><span>Cursor</span></div>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section" id="projects">
-      <div class="section-heading">
+    <!-- ======================= WORK ======================= -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
         <div>
-          <p class="kicker">Portfolio</p>
-          <h2>Selected project work.</h2>
+          <p class="kicker">02 — Selected work</p>
+          <h2>Live products, <em>built end to end.</em></h2>
         </div>
         <p class="count-line"><span id="projectCount">16</span> <span id="projectLabel">projects</span></p>
       </div>
 
-      <div class="filters" role="toolbar" aria-label="Filter projects">
+      <div class="filters reveal" role="toolbar" aria-label="Filter projects">
         <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="filter-btn" type="button" data-filter="education" aria-pressed="false">Education</button>
         <button class="filter-btn" type="button" data-filter="commerce" aria-pressed="false">Commerce</button>
@@ -130,284 +148,184 @@
         <button class="filter-btn" type="button" data-filter="impact" aria-pressed="false">Impact</button>
       </div>
 
-      <div class="project-grid">
-        <article class="project-card" data-cat="education" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/rgcsm.png" alt="" width="250" height="250">
-          </div>
-          <div class="project-top">
-            <span class="index">01</span>
-            <span class="status">Live</span>
-          </div>
+      <div class="project-grid" id="projectGrid">
+
+        <article class="project-card reveal" data-cat="education">
+          <div class="project-top"><span class="index">01</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="gold"><img src="assets/images/rgcsm.png" alt="RGCSM logo" loading="lazy" onerror="this.remove()"><span>RG</span></div>
           <p class="project-type">Franchise · Education</p>
           <h3>RGCSM</h3>
           <p>Franchise and training platform for certified digital-literacy and skill-development programmes.</p>
-          <a class="visit" href="https://rgcsm.org/" target="_blank" rel="noopener noreferrer">
-            <span>rgcsm.org</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://rgcsm.org/" target="_blank" rel="noopener noreferrer"><span>rgcsm.org</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="commerce" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/rgcsm-publication.png" alt="" width="1800" height="750">
-          </div>
-          <div class="project-top">
-            <span class="index">02</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="commerce">
+          <div class="project-top"><span class="index">02</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="violet"><img src="assets/images/rgcsm-publication.png" alt="RGCSM Publication logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">E-commerce · Publishing</p>
           <h3>RGCSM Publication</h3>
           <p>E-commerce storefront for publications and learning materials.</p>
-          <a class="visit" href="https://rgcsmpublications.com/" target="_blank" rel="noopener noreferrer">
-            <span>rgcsmpublications.com</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://rgcsmpublications.com/" target="_blank" rel="noopener noreferrer"><span>rgcsmpublications.com</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="education" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/rgcsmskill.webp" alt="" width="400" height="160">
-          </div>
-          <div class="project-top">
-            <span class="index">03</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="education">
+          <div class="project-top"><span class="index">03</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="blue"><img src="assets/images/rgcsmskill.webp" alt="RGCSM Online logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Education · Online learning</p>
           <h3>RGCSM Online</h3>
           <p>Online course catalogue for browsing and accessing training programmes.</p>
-          <a class="visit" href="https://www.rgcsm.org/online/course.php" target="_blank" rel="noopener noreferrer">
-            <span>rgcsm.org/online</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://www.rgcsm.org/online/course.php" target="_blank" rel="noopener noreferrer"><span>rgcsm.org/online</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="healthcare" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/medisaver.png" alt="" width="296" height="72">
-          </div>
-          <div class="project-top">
-            <span class="index">04</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="healthcare">
+          <div class="project-top"><span class="index">04</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="teal"><img src="assets/images/medisaver.png" alt="Medisaver logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Healthcare</p>
           <h3>Medisaver</h3>
           <p>Healthcare platform for memberships, pharmacy operations, and day-to-day administration.</p>
-          <a class="visit" href="https://medisaver.in/" target="_blank" rel="noopener noreferrer">
-            <span>medisaver.in</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://medisaver.in/" target="_blank" rel="noopener noreferrer"><span>medisaver.in</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="lifestyle" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/tsbos.png" alt="" width="400" height="93">
-          </div>
-          <div class="project-top">
-            <span class="index">05</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="lifestyle">
+          <div class="project-top"><span class="index">05</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="rose"><img src="assets/images/tsbos.png" alt="TSBOS logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Professional services</p>
           <h3>TSBOS</h3>
           <p>Website for face reading, graphology, and numerology consulting.</p>
-          <a class="visit" href="https://thesommnathbhattacharyaa.in/" target="_blank" rel="noopener noreferrer">
-            <span>thesommnathbhattacharyaa.in</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://thesommnathbhattacharyaa.in/" target="_blank" rel="noopener noreferrer"><span>thesommnathbhattacharyaa.in</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="lifestyle" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/divine.png" alt="" width="400" height="151">
-          </div>
-          <div class="project-top">
-            <span class="index">06</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="lifestyle">
+          <div class="project-top"><span class="index">06</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="rose"><img src="assets/images/divine.png" alt="Divine Touch logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Wellbeing</p>
           <h3>Divine Touch</h3>
           <p>Brand website for a wellbeing practice covering mental, physical, and spiritual development.</p>
-          <a class="visit" href="https://divinetouch.info/" target="_blank" rel="noopener noreferrer">
-            <span>divinetouch.info</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://divinetouch.info/" target="_blank" rel="noopener noreferrer"><span>divinetouch.info</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="education" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/kedusity.png" alt="" width="400" height="156">
-          </div>
-          <div class="project-top">
-            <span class="index">07</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="education">
+          <div class="project-top"><span class="index">07</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="blue"><img src="assets/images/kedusity.png" alt="Kedusity logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Education · LMS</p>
           <h3>Kedusity</h3>
           <p>Learning management system for course delivery and learner administration.</p>
-          <a class="visit" href="https://kriscent.com/product/kedusity/" target="_blank" rel="noopener noreferrer">
-            <span>kriscent.com/kedusity</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://kriscent.com/product/kedusity/" target="_blank" rel="noopener noreferrer"><span>kriscent.com/kedusity</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="education" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/k-academics.png" alt="" width="343" height="76">
-          </div>
-          <div class="project-top">
-            <span class="index">08</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="education">
+          <div class="project-top"><span class="index">08</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="blue"><img src="assets/images/k-academics.png" alt="K-Academics logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Education · ERP</p>
-          <h3>K-academics</h3>
+          <h3>K-Academics</h3>
           <p>Academic ERP for institute operations, from admissions through daily academic administration.</p>
-          <a class="visit" href="https://kriscent.com/product/k-academics/" target="_blank" rel="noopener noreferrer">
-            <span>kriscent.com/k-academics</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://kriscent.com/product/k-academics/" target="_blank" rel="noopener noreferrer"><span>kriscent.com/k-academics</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="business" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/mapl.png" alt="" width="166" height="73">
-          </div>
-          <div class="project-top">
-            <span class="index">09</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="business">
+          <div class="project-top"><span class="index">09</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="gold"><img src="assets/images/mapl.png" alt="MAPL logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Corporate</p>
           <h3>MAPL</h3>
           <p>Corporate website for MAPL Bharat.</p>
-          <a class="visit" href="https://maplbharat.com/" target="_blank" rel="noopener noreferrer">
-            <span>maplbharat.com</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://maplbharat.com/" target="_blank" rel="noopener noreferrer"><span>maplbharat.com</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="business" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/ferranza.png" alt="" width="179" height="45">
-          </div>
-          <div class="project-top">
-            <span class="index">10</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="business">
+          <div class="project-top"><span class="index">10</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="violet"><img src="assets/images/ferranza.png" alt="Ferrenza EV logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Automotive</p>
           <h3>Ferrenza EV</h3>
           <p>Brand website for an electric-vehicle company.</p>
-          <a class="visit" href="https://ferranzaev.in/" target="_blank" rel="noopener noreferrer">
-            <span>ferranzaev.in</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://ferranzaev.in/" target="_blank" rel="noopener noreferrer"><span>ferranzaev.in</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="lifestyle" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/kastrofy.png" alt="" width="500" height="169">
-          </div>
-          <div class="project-top">
-            <span class="index">11</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="lifestyle">
+          <div class="project-top"><span class="index">11</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="violet"><img src="assets/images/kastrofy.png" alt="K-Astrofy logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Astrology · Platform</p>
           <h3>K-Astrofy</h3>
           <p>Online astrology platform for consultations, astrologer profiles, and client guidance.</p>
-          <a class="visit" href="https://kriscent.com/product/kastrofy/" target="_blank" rel="noopener noreferrer">
-            <span>kriscent.com/kastrofy</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://kriscent.com/product/kastrofy/" target="_blank" rel="noopener noreferrer"><span>kriscent.com/kastrofy</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="travel" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/paras-travels.png" alt="" width="500" height="500">
-          </div>
-          <div class="project-top">
-            <span class="index">12</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="travel">
+          <div class="project-top"><span class="index">12</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="teal"><img src="assets/images/paras-travels.png" alt="Paras Travels logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Travel</p>
           <h3>Paras Travels</h3>
           <p>Company website for a travel business.</p>
-          <a class="visit" href="https://parastravels.co.in/" target="_blank" rel="noopener noreferrer">
-            <span>parastravels.co.in</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://parastravels.co.in/" target="_blank" rel="noopener noreferrer"><span>parastravels.co.in</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="travel" data-status="live">
-          <div class="project-top">
-            <span class="index">13</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="travel">
+          <div class="project-top"><span class="index">13</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="teal"><img src="assets/images/vjoy.png" alt="VJoy World logo" loading="lazy" onerror="this.remove()"><span>VJ</span></div>
           <p class="project-type">Group travel</p>
           <h3>VJoy World</h3>
           <p>Group-travel platform for friends, reunions, and families, with per-person pricing.</p>
-          <a class="visit" href="https://vjoyworld.com/" target="_blank" rel="noopener noreferrer">
-            <span>vjoyworld.com</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://vjoyworld.com/" target="_blank" rel="noopener noreferrer"><span>vjoyworld.com</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="impact" data-status="live">
-          <div class="project-top">
-            <span class="index">14</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="impact">
+          <div class="project-top"><span class="index">14</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="gold"><img src="assets/images/shreeshreemsf.png" alt="Shree Shree MSF logo" loading="lazy" onerror="this.remove()"><span>SM</span></div>
           <p class="project-type">Non-profit</p>
           <h3>Shree Shree Micro Serve Foundations</h3>
           <p>Organisation website for Shree Shree Micro Serve Foundations.</p>
-          <a class="visit" href="https://shreeshreemsf.com/" target="_blank" rel="noopener noreferrer">
-            <span>shreeshreemsf.com</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://shreeshreemsf.com/" target="_blank" rel="noopener noreferrer"><span>shreeshreemsf.com</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="commerce" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/sna-mart.png" alt="" width="384" height="78">
-          </div>
-          <div class="project-top">
-            <span class="index">15</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="commerce">
+          <div class="project-top"><span class="index">15</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="violet"><img src="assets/images/sna-mart.png" alt="SNA Mart logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">E-commerce</p>
           <h3>SNA Mart</h3>
           <p>Online store for deals and everyday shopping.</p>
-          <a class="visit" href="https://www.snamart.com/" target="_blank" rel="noopener noreferrer">
-            <span>snamart.com</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://www.snamart.com/" target="_blank" rel="noopener noreferrer"><span>snamart.com</span><span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="project-card" data-cat="commerce" data-status="live">
-          <div class="project-mark">
-            <img src="assets/images/laiza.png" alt="" width="12500" height="6250">
-          </div>
-          <div class="project-top">
-            <span class="index">16</span>
-            <span class="status">Live</span>
-          </div>
+        <article class="project-card reveal" data-cat="commerce">
+          <div class="project-top"><span class="index">16</span><span class="status"><span class="dot"></span>Live</span></div>
+          <div class="project-mark" data-hue="rose"><img src="assets/images/laiza.png" alt="Laiza logo" loading="lazy" onerror="this.remove()"></div>
           <p class="project-type">Social commerce</p>
           <h3>Laiza</h3>
           <p>Social commerce platform for discovering products in short videos and shopping in one tap.</p>
-          <a class="visit" href="https://laiza.live/" target="_blank" rel="noopener noreferrer">
-            <span>laiza.live</span><span aria-hidden="true">↗</span>
-          </a>
+          <a class="visit" href="https://laiza.live/" target="_blank" rel="noopener noreferrer"><span>laiza.live</span><span aria-hidden="true">↗</span></a>
         </article>
+
       </div>
-      <p class="disclaimer">Summaries describe the public websites. Confidential client code and data are not included.</p>
+      <p class="disclaimer reveal">Summaries describe the public websites. Confidential client code and data are not included.</p>
     </section>
 
+    <!-- ======================= EXPERIENCE ======================= -->
     <section class="section" id="experience">
-      <div class="lower-grid">
-        <article class="panel">
-          <p class="kicker">Experience</p>
-          <h2>Professional background.</h2>
-          <div class="timeline">
-            <span class="timeline-dot" aria-hidden="true"></span>
+      <div class="section-head reveal">
+        <p class="kicker">03 — Experience</p>
+        <h2>Professional <em>background.</em></h2>
+      </div>
+
+      <div class="exp-grid">
+        <article class="panel reveal">
+          <div class="exp-head">
+            <span class="exp-logo" aria-hidden="true">PS</span>
             <div>
               <h3>Full-Stack Developer</h3>
-              <p class="role">4 years of professional experience</p>
-              <p>End-to-end delivery of responsive interfaces and PHP and Laravel applications, including admin workflows, REST APIs, payment and OTP gateway integrations, AWS, and server deployment.</p>
-              <p class="scope-label">Scope of work</p>
-              <ul class="check-list experience-points">
-                <li>Education, healthcare, commerce, travel, and organisation products</li>
-                <li>Admin panels, role-based access, and database-backed workflows</li>
-                <li>Payment gateways, OTP gateways, and other third-party integrations</li>
-                <li>Server deployment, production support, and working knowledge of AWS</li>
-              </ul>
+              <p class="exp-role">4 years of professional experience</p>
             </div>
           </div>
+          <p>End-to-end delivery of responsive interfaces and PHP / Laravel applications — admin workflows, REST APIs, payment and OTP gateway integrations, AWS, and server deployment.</p>
+          <p class="scope-label">Scope of work</p>
+          <ul class="check-list">
+            <li>Education, healthcare, commerce, travel, and organisation products</li>
+            <li>Admin panels, role-based access, and database-backed workflows</li>
+            <li>Payment gateways, OTP gateways, and other third-party integrations</li>
+            <li>Server deployment, production support, and working knowledge of AWS</li>
+          </ul>
         </article>
-        <article class="panel">
-          <p class="kicker">Approach</p>
-          <h2>How I contribute.</h2>
+
+        <article class="panel reveal">
+          <h3>How I contribute</h3>
           <ul class="check-list">
             <li>Responsive interfaces with HTML, CSS, JavaScript, jQuery, and Bootstrap</li>
             <li>Application features in PHP and Laravel</li>
@@ -422,27 +340,30 @@
       </div>
     </section>
 
+    <!-- ======================= CONTACT ======================= -->
     <section class="contact-wrap" id="contact">
       <div class="contact-section">
-        <div>
-          <p class="kicker">Contact</p>
-          <h2>Available for roles and <em>project work.</em></h2>
-          <p>For a full-time role, a collaboration, or a freelance engagement, write by email or connect on LinkedIn.</p>
+        <div class="reveal">
+          <p class="kicker">04 — Contact</p>
+          <h2>Let's build something <em>that ships.</em></h2>
+          <p>For a full-time role, a collaboration, or a freelance engagement — write by email or connect on LinkedIn.</p>
         </div>
-        <div class="contact-actions">
-          <a class="button button-gold" href="mailto:pritamsinghchouhanpsc@gmail.com">Email</a>
-          <a class="button button-ghost" href="https://github.com/priyatam-singh-10" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="button button-ghost" href="https://www.linkedin.com/in/priyatam-singh-561b50241" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <div class="contact-actions reveal">
+          <a class="btn btn-gold" href="mailto:pritamsinghchouhanpsc@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="https://github.com/priyatam-singh-10" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/priyatam-singh-561b50241" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- ======================= FOOTER ======================= -->
   <footer>
-    <a class="brand" href="#home"><span class="brand-mark">P</span><span>Priyatam Singh</span></a>
-    <p>© <span id="year"></span> Priyatam Singh. Full-Stack Developer.</p>
-    <a class="back-top" href="#home">Back to top</a>
+    <a class="brand" href="#home"><span class="brand-mark">P</span><span class="brand-name">Priyatam Singh</span></a>
+    <p>© <span id="year"></span> Priyatam Singh · Full-Stack Developer · Jodhpur, India</p>
+    <a class="back-top" href="#home">Back to top ↑</a>
   </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
